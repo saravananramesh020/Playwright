@@ -12,7 +12,6 @@ async post(url : string,data : undefined){
 async put(url : string, data :any){
     return await this.request.put(url,{data:data})
 }
-async delete(url :string){
-      return await this.request.delete(url)
-}
+
+
 }
