@@ -27,3 +27,8 @@ await expect(dbuser.length).toBeGreaterThan(0)
 const firstuser = await dbuser[0].username;
 await expect(User.api[0].title).toBe(firstuser);
 })  
+test("duplicate check",async({page})=>{
+await page.goto('https://www.programiz.com/typescript/online-compiler/')
+await expect(page).toHaveTitle('Online Typescript Compiler (Editor) - Programiz')
+
+})
